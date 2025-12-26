@@ -1,0 +1,173 @@
+/* Admin Dashboard Styling */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: #2ed573;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Dashboard Section */
+.dashboard {
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section Headings */
+.dashboard h2 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #2f3542;
+    border-bottom: 2px solid #2ed573;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Student List */
+#studentList li {
+    background-color: #fff;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Buttons (optional for admin actions) */
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2ed573;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #26c281;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    .dashboard {
+        padding: 15px;
+    }
+
+    #studentList li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    button {
+        margin-top: 8px;
+        width: 100%;
+    }
+}
+/* General Page Style */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  color: #2c3e50;
+}
+
+/* Form Container */
+form {
+  max-width: 500px;
+  background-color: #ffffff;
+  margin: 30px auto;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Inputs & Textarea */
+input, textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* Button */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Activities List */
+h3 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+ul#activityList {
+  max-width: 500px;
+  margin: 10px auto 30px auto;
+  padding: 0;
+  list-style: none;
+}
+
+ul#activityList li {
+  background-color: #ffffff;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-size: 15px;
+  color: #444;
+}

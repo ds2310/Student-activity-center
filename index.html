@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Activity Center - Login</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section class="login-section">
+        <div class="container">
+            <div class="left-panel">
+                <h1>Welcome Back!</h1>
+                <p>Track your activities, register for events, and stay updated.</p>
+            </div>
+            <div class="right-panel">
+                <h2>Login</h2>
+                <label>Username / Email*</label>
+                <input type="text" id="loginUser" placeholder="Enter username or email">
+                <label>Password*</label>
+                <input type="password" id="loginPwd" placeholder="Enter password">
+                <button onclick="signIn()">Login</button>
+                <p class="signup-text">Don't have an account? <span onclick="showSignup()">Sign Up</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign Up Popup -->
+    <div class="popup" id="signupPopup">
+        <div class="popup-content">
+            <button class="close" onclick="closeSignup()">x</button>
+            <h2>Create Account</h2>
+            <input type="text" id="firstName" placeholder="First Name">
+            <input type="text" id="lastName" placeholder="Last Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+            <input type="password" id="rePassword" placeholder="Re-type Password">
+            <select id="role">
+                <option value="student">Student</option>
+                <option value="admin">Admin</option>
+            </select>
+            <button onclick="createAccount()">Create Account</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
